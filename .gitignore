@@ -1,0 +1,42 @@
+/ref docs
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+
+# jupyter
+.ipynb_checkpoints/
+
+# data — too large to commit
+data/
+
+# embeddings and indices — regenerate from source
+outputs/embeddings/
+outputs/embeddings_paris/
+outputs/indices/
+outputs/indices_paris/
+
+# checkpoint — too large to commit
+checkpoints/model.safetensors
+
+# keep config.json so the checkpoint format is documented
+!checkpoints/config.json
+
+# tarballs left over from download
+*.tgz
+*.tar.gz
+
+# os
+.DS_Store
+Thumbs.db
+
+# ide
+.vscode/
+.idea/
+
+
+
+outputs/metrics/
+outputs/metrics_paris/
